@@ -5,15 +5,15 @@ Front!!~
 Back!!~
 <img width="660" height="502" alt="image" src="https://github.com/user-attachments/assets/adb88835-d1f2-4f08-bddb-37fc58e63f6c" />
 
-The  business card was made with my favourite video game character in mind which is Raze from Valorant and at the back is my personal logo known as breaking point!~\
+The  business card was made with my favourite video game character in mind which is Raze from Valorant and at the back is my personal logo known as breaking point!\
 The shape is also designed so that it can fit inside my wallet but will stick out a bit so i can easily take it out whenever I want!
-It can be used to transfer data like your youtube channnel!~ or a phone number directly onto the other persons phone!
+It can be used to transfer data like your youtube channnel! or a phone number directly onto the other persons phone!
 ![Uploading image.png…]()
 
 BOM:
-C1,0603,1,220n,(basically to store the power!~)\
+C1,0603,1,220n,(basically to store the power!)\
 D1,0805,1,LED,(lights!!!!)\
 R1,0603,1,47,(resistor to not burn the light and save on power!~ (the capacitor is not that big))\
-U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403 (the antenna!~)
+U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403 (the antenna!)
 
 The price to build everything from the components to the pcb itself is about 50 dollars for 5 (WHATTTT). I was gonna buy but like idt I can ;-;
